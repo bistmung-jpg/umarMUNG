@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR" style=""><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;1,9..40,400&amp;family=Geist:wght@100..900&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        try {
+            try {
+                tailwind.config = {
+                    darkMode: "class",
+                    theme: {
+                        extend: {
+                            "colors": {
+                                "on-tertiary-fixed": "#191c1d",
+                                "on-error-container": "#93000a",
+                                "surface-dim": "#dcd9d9",
+                                "surface-bright": "#fcf9f8",
+                                "background": "#fcf9f8",
+                                "tertiary-fixed": "#e1e3e4",
+                                "secondary-container": "#fcd03d",
+                                "primary": "#00103e",
+                                "on-tertiary-container": "#8f9192",
+                                "on-primary-fixed": "#00164d",
+                                "secondary-fixed-dim": "#edc22e",
+                                "on-tertiary-fixed-variant": "#454748",
+                                "surface": "#fcf9f8",
+                                "on-primary": "#ffffff",
+                                "error": "#ba1a1a",
+                                "surface-container-lowest": "#ffffff",
+                                "on-secondary-container": "#705900",
+                                "outline-variant": "#c5c6d2",
+                                "surface-container": "#f0eded",
+                                "on-secondary-fixed-variant": "#574500",
+                                "error-container": "#ffdad6",
+                                "on-tertiary": "#ffffff",
+                                "surface-variant": "#e5e2e1",
+                                "surface-container-highest": "#e5e2e1",
+                                "tertiary-container": "#272a2b",
+                                "tertiary": "#131617",
+                                "secondary": "#745c00",
+                                "primary-container": "#0a2463",
+                                "on-surface": "#1c1b1b",
+                                "on-error": "#ffffff",
+                                "on-primary-fixed-variant": "#2e4382",
+                                "secondary-fixed": "#ffe089",
+                                "on-background": "#1c1b1b",
+                                "outline": "#757681",
+                                "tertiary-fixed-dim": "#c5c7c8",
+                                "surface-container-high": "#eae7e7",
+                                "on-secondary": "#ffffff",
+                                "surface-tint": "#475b9c",
+                                "primary-fixed": "#dce1ff",
+                                "inverse-primary": "#b5c4ff",
+                                "surface-container-low": "#f6f3f2",
+                                "inverse-surface": "#313030",
+                                "inverse-on-surface": "#f3f0ef",
+                                "on-surface-variant": "#444650",
+                                "on-primary-container": "#7a8ed2",
+                                "primary-fixed-dim": "#b5c4ff",
+                                "on-secondary-fixed": "#241a00"
+                            },
+                            "borderRadius": {
+                                "DEFAULT": "0.125rem",
+                                "lg": "0.25rem",
+                                "xl": "0.5rem",
+                                "full": "0.75rem"
+                            },
+                            "spacing": {
+                                "stack-md": "32px",
+                                "gutter": "32px",
+                                "margin-desktop": "80px",
+                                "stack-lg": "64px",
+                                "margin-mobile": "24px",
+                                "container-max": "1440px",
+                                "stack-xl": "120px"
+                            },
+                            "fontFamily": {
+                                "body-md": ["DM Sans"],
+                                "label-caps": ["Geist"],
+                                "headline-sm": ["Manrope"],
+                                "headline-md": ["Manrope"],
+                                "display-lg-mobile": ["Manrope"],
+                                "display-lg": ["Manrope"],
+                                "body-lg": ["DM Sans"]
+                            },
+                            "fontSize": {
+                                "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                                "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                                "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                                "headline-md": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                                "display-lg-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                                "display-lg": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                                "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                            }
+                        },
+                    },
+                }
+            } catch (_e) {}
+        } catch (_e) {}
+    </script>
+<meta charset="utf-8"/>
+</head>
+<body class="bg-surface text-on-surface selection:bg-secondary-container selection:text-on-secondary-container font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface/80 backdrop-blur-md border-b border-outline-variant/10 shadow-sm transition-all duration-300 ease-in-out">
+<nav class="flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<a class="font-headline-sm text-headline-sm font-bold tracking-tighter text-primary dark:text-primary-fixed" href="#">BISTMUNG</a>
+<div class="hidden md:flex items-center gap-10">
+<a class="font-body-md text-body-md text-primary dark:text-primary-fixed border-b-2 border-secondary-container pb-1 transition-all duration-300" href="#work">Work</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors transition-all duration-300" href="#contact">Contact</a>
+<a class="bg-primary text-on-primary px-6 py-3 font-label-caps text-label-caps hover:opacity-80 transition-opacity duration-300" href="#contact">Get in Touch</a>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex flex-col justify-center items-center text-center px-margin-mobile pt-20">
+<div class="absolute inset-0 -z-10 overflow-hidden">
+</div>
+<div class="max-w-4xl space-y-stack-md" data-aos="fade-up">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary leading-tight">
+                Bistmung
+            </h1>
+<p class="font-headline-sm text-headline-sm text-on-surface-variant opacity-80 max-w-2xl mx-auto">
+                Editor de Vídeo • Motion Design
+            </p>
+<div class="pt-8">
+<a class="inline-flex items-center gap-4 bg-secondary-container text-on-secondary-container px-12 py-5 font-label-caps text-label-caps tracking-[0.2em] hover:scale-105 transition-transform duration-300 shadow-lg shadow-secondary-container/20 group" href="#work">
+                    VER PROJETOS
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Scroll Indicator -->
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce opacity-40">
+<span class="material-symbols-outlined text-[32px]">keyboard_double_arrow_down</span>
+</div>
+</section>
+<!-- Portfolio Section -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto py-stack-xl space-y-stack-xl" id="work">
+<!-- Vídeos Longos Section -->
+<div class="space-y-stack-lg">
+<div class="border-l-4 border-secondary-container pl-6">
+<span class="font-label-caps text-label-caps text-secondary block mb-2">SELECTED WORKS</span>
+<h2 class="font-headline-md text-headline-md text-primary">Vídeos Longos</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Long Video: Paige -->
+<div class="group cursor-pointer">
+<button class="w-full text-left block relative overflow-hidden aspect-video bg-surface-container border border-outline-variant/10 rounded-xl" onclick="openVideoModal('https://www.youtube.com/embed/1BkQNYq9IC8', 'landscape')">
+<img alt="Natlan Thumbnail" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnN1BTX9a-Ad7w3nLYdbXuV0CzE-iI8SXuT45rrrXEgMA1BjJNtOOLEsWwR8YJpzm8R6wZ_8Hf0Xv-fvYX9NxbBbHepTQZKyHxwd_GwENTTDie__qoIQMpORC44MTSpgYjklsUs19fQA4X1JF1YF7_mh8dWyDhppfzVKXNZGSUeQz7OMOuQPpwZQJZgsRrN1ZLmu60MeaFGp6p4L7oGrcPaIHckKThplzAyP0C2RjmoL2FaJdCeV-1QwMCReKMOlJYLQ"/>
+<div class="absolute inset-0 flex items-center justify-center bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-6xl text-on-primary">play_circle</span>
+</div>
+</button>
+<div class="mt-6 flex justify-between items-start" onclick="openVideoModal('https://www.youtube.com/embed/1BkQNYq9IC8', 'landscape')">
+<div>
+<span class="font-label-caps text-label-caps text-on-surface-variant">CLIENT: PAIGE</span>
+<h3 class="font-headline-sm text-headline-sm mt-2 text-primary">Natlan realmente foi a PIOR região de Genshin?</h3>
+</div>
+<span class="font-label-caps text-label-caps bg-primary text-on-primary px-3 py-1">LONG-FORM</span>
+</div>
+</div>
+<!-- Long Video: Userpote -->
+<div class="group cursor-pointer">
+<button class="w-full text-left block relative overflow-hidden aspect-video bg-surface-container border border-outline-variant/10 rounded-xl" onclick="openVideoModal('https://www.youtube.com/embed/SSUqM88rhBA', 'landscape')">
+<img alt="Para Lanches Thumbnail" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuByyVk4xn4ZsXrZpTHv6gdr9UjJI4l7jaxgZb_LqIRmCuzaBWJCMKzC5SoHhGJWPbovSG1R4taA1mMxtkHwyHtTLkGD8gm679tOvQWx44v3KBpmk-VrJRklXq3hCTaYKOOmR5ODIJabHK448riwPpGd0MXwJ-EkIUf8IViqhKzu4X6bqmWOEsZGdUpGfW2KTk_1H66qNfthzpXreRjypb2RvIzCgp1LUJi3O6oEndgER8HKo5lgraDuMbfWwXcxzONXeg"/>
+<div class="absolute inset-0 flex items-center justify-center bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-6xl text-on-primary">play_circle</span>
+</div>
+</button>
+<div class="mt-6" onclick="openVideoModal('https://www.youtube.com/embed/SSUqM88rhBA', 'landscape')">
+<span class="font-label-caps text-label-caps text-on-surface-variant">CLIENT: USERPOTE</span>
+<h3 class="font-headline-sm text-headline-sm mt-2 text-primary">PARA LANCHES UMA PAGINA INTANKAVEL</h3>
+</div>
+</div>
+</div>
+</div>
+<!-- Vídeos Curtos Section -->
+<div class="space-y-stack-lg">
+<div class="border-l-4 border-secondary-container pl-6">
+<span class="font-label-caps text-label-caps text-secondary block mb-2">DYNAMIC CONTENT</span>
+<h2 class="font-headline-md text-headline-md text-primary">Vídeos Curtos</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Short 01 -->
+<div class="group cursor-pointer">
+<button class="w-full text-left block aspect-[9/16] bg-surface-container overflow-hidden border border-outline-variant/10 rounded-xl" onclick="openVideoModal('https://www.youtube.com/embed/O-TaMXAIBwE', 'portrait')">
+<div class="relative w-full h-full flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center blur-md opacity-40 scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC-jBWyoQ-tf6OuyRAcMBq5kAokuPfCdksEd5N9tdWJKDJ8bfDaCLt39QdacTizT6jEo7RTMJkjT9eU1fFRfIEANjrp8NAKJEO4WfbgosbL6p0-qpKmsSrgaK_BUXD_ByEcdsXCQol9uaur2_5ai2GGMhQdtrieGRQHp3gQDXzK0q5NR0TpkaA6E30cgK9rc-KmVGGOEhWSuGLis7J4A4q7q6howCyKUYlPkyq-XeMxDKgxGAVzi0Ki4YSw5YStjULQNw');"></div>
+<img alt="Short Thumbnail" class="relative z-10 w-full h-auto object-contain transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCti2-UJvOGXClviW0T-ivP0GQ4C7gRCWliMdoxrhc9aJfdfMPE1S7C6pgetQRl9EvhqDnLE1QTYkHXPbhqixI6gr-_Z_G57aa9eNHKhuIvNyeTLuu0Ef_qtKXVmAQ9ySQPyzLAKmFpIqXcijLtsU6L4EoRTyt-SHHpeyoLlZTECGJ_XgJraXbbuBETNPFyu0EmjpSc8DdF7kDjVqnILIAqd6rxy1djri7vya0yFJaniMTKDKDDEaovoC3qToCWCi-ghg"/>
+<div class="absolute inset-0 z-20 flex items-center justify-center bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-6xl text-on-primary">play_circle</span>
+</div>
+</div>
+</button>
+<div class="mt-4" onclick="openVideoModal('https://www.youtube.com/embed/O-TaMXAIBwE', 'portrait')">
+<span class="font-label-caps text-label-caps text-on-surface-variant">CLIENT: SPINI SPLEND</span>
+<h4 class="font-body-md text-body-md font-bold mt-1">Spini Splend</h4>
+</div>
+</div>
+<!-- Short 02 -->
+<div class="group cursor-pointer">
+<button class="w-full text-left block aspect-[9/16] bg-surface-container overflow-hidden border border-outline-variant/10 rounded-xl" onclick="openVideoModal('https://www.youtube.com/embed/UCeBI96dRQQ', 'portrait')">
+<div class="relative w-full h-full flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center blur-md opacity-40 scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBR6QduF8aIq_ki6w363ElFm-YRd_fe6PNqypVoDIWYPFnqR9TW-x4FAa8zOM91Pi9R-V39LfNUP-Uvm2SHGg48llgV8GY_tVG8zBiCxw52zg9sbTXrDCU5-BT3IxOPLahfjyE13pf4evAD4rHjv3ZgZU_I_SE7z0sMCO2eEmqbyW9gS1-Kyt8B2eKoU0js9mxWNErvf0V6cJP9woa40d7XC9LBC6NRdGISYeOePuZpOOcP2wtC5s5mcb-27cuOGYjjQg');"></div>
+<img alt="Short Thumbnail" class="relative z-10 w-full h-auto object-contain transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-00EExN3yuTWfTmHQj-or9D61H7xqXOh-zskLYNUOFGcCz6macOX_LqJ4cSHV4i0Gjb-lAna9VsMOVlvcVCTW5No_3E-WXiZQVwq-Ka0MxhJJ__hWUazU7QwziQFObfHv-uJ_oqheI9IE5SKzelgvL1ZyqsjrR4Mp4Ly1VgxM5HLbvA0wSRKd6guADJBD4HTJ85URXl3LYXF0PgZzSOHYnS5jfHyerWCnXTdy8cuOB_uISP7UDJx3QJO5JuHuMjd3yg"/>
+<div class="absolute inset-0 z-20 flex items-center justify-center bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-6xl text-on-primary">play_circle</span>
+</div>
+</div>
+</button>
+<div class="mt-4" onclick="openVideoModal('https://www.youtube.com/embed/UCeBI96dRQQ', 'portrait')">
+<span class="font-label-caps text-label-caps text-on-surface-variant">CLIENT: SPINI SPLEND</span>
+<h4 class="font-body-md text-body-md font-bold mt-1">Spini Splend</h4>
+</div>
+</div>
+<!-- Short 03 -->
+<div class="group cursor-pointer">
+<button class="w-full text-left block aspect-[9/16] bg-surface-container overflow-hidden border border-outline-variant/10 rounded-xl" onclick="openVideoModal('https://www.youtube.com/embed/cUxAqs_n7z0', 'portrait')">
+<div class="relative w-full h-full flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center blur-md opacity-40 scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDKTg3ovUhi-r6gqTLykfUUKfKjUTs4da7x0c8LX-KS5E1sSphyAOFGb-opc8JiTbFzAd6GNGMOKiToa2kRoxkfdIuNqDlJN2QGFuq1NbO7j9xgMkCDAmS4A2u5eE4Cz_VhewhMYFJ7mwQn55WwjMOAt64i_UvtVLPjnobCSJzrGjLakh0jnGTgCKoQ81fdKjspv4DTcB6ux2fZ8YZqrmpohPvxMO4yC4klX5zHCVgIKHm7aNJBVl_PrrzR_nnvYk9GAw');"></div>
+<img alt="Short Thumbnail" class="relative z-10 w-full h-auto object-contain transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDd-oNEv5wcoeqqiZunZG9ZgdTgyuZ4050aZt6kH305I5D0qJaYtPjXpmUJn7rkBgWxycME79ZRkjFOOiyGN6KdISf038nlbJqS1ILAcrTcgIWU9-ogBGbE2PipuLhmD_MDFFFTYpNKLkbwOVIGFsc-DCitr-24qMvciYyZcuLHno8knPopziejLnmDefEfpXACWdw5CUB5EKa4Bzwj2FN92RVhuxtlr2xodmV_Tvj2MnBruQAXRJZacO4fWjvZBVzbcA"/>
+<div class="absolute inset-0 z-20 flex items-center justify-center bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-6xl text-on-primary">play_circle</span>
+</div>
+</div>
+</button>
+<div class="mt-4" onclick="openVideoModal('https://www.youtube.com/embed/cUxAqs_n7z0', 'portrait')">
+<span class="font-label-caps text-label-caps text-on-surface-variant">CLIENT: SPINI SPLEND</span>
+<h4 class="font-body-md text-body-md font-bold mt-1">Spini Splend</h4>
+</div>
+</div>
+</div>
+</div>
+<!-- Motion Design Section -->
+<div class="space-y-stack-lg">
+<div class="border-l-4 border-secondary-container pl-6">
+<span class="font-label-caps text-label-caps text-secondary block mb-2">VISUAL ARTISTRY</span>
+<h2 class="font-headline-md text-headline-md text-primary">Motion Design</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Motion: Mito da Caverna -->
+<div class="md:col-span-6 group cursor-pointer flex flex-col" onclick="openVideoModal('https://twitter.com/bistmung/status/2078215395903778843', 'twitter')">
+<div class="relative overflow-hidden flex-grow bg-surface-container border border-outline-variant/10 aspect-video rounded-xl">
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-4xl opacity-20">motion_mode</span>
+</div>
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="A cinematic motion design frame illustrating the Allegory of the Cave" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCQaChZzvFypdKTlAeTGunAOZ-8gFiEdPy3m5sUfvKgN1EJwK2sXvU26X2EpXrqtk0tUMlvJb04Y2PVWe2xCDi0Jb5CjXlaHATpvbfgUrVzhQaN9zkxxR3rI8Kb8SsYaMV6k5mK2q9beqoHvu38XRnmnEwYUKxpkKIPQT8m42Un9Xd6iAQUAEVL3dICo8UM1DX7SJklM4tDD5UKAX9XUSUSbGi-W7nHoJpzf0UdMAEdUlYve_MR_L1ZvMpOsn-aTCOxug");'></div>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-sm">
+<span class="bg-secondary-container text-on-secondary-container px-6 py-3 font-label-caps text-label-caps">WATCH PREVIEW</span>
+</div>
+</div>
+<div class="mt-6">
+<span class="font-label-caps text-label-caps text-on-surface-variant">MOTION DESIGN</span>
+<h3 class="font-headline-sm text-headline-sm mt-2 text-primary">Mito da Caverna</h3>
+</div>
+</div>
+<!-- Motion: Teoria da Mente -->
+<div class="md:col-span-6 group cursor-pointer" onclick="openVideoModal('https://twitter.com/bistmung/status/2076712928791679071', 'twitter')">
+<div class="relative overflow-hidden aspect-video bg-surface-container border border-outline-variant/10 rounded-xl">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Theory of Mind motion graphics" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC4djF0prFGViOG9jPzCG-mhonwqwhhCH6PowGEx0IHegaq2LDNI0zRJF7xYu9dzSTwpEUZJjVm5a7_anri5rGOlWLgnz_0E4eBlsgZ8A0ihSpfCsJRPd8ivJn3O4cFdjy-o0mV1Qg1Pa0QKEQ4ERs0jh5TfT354GTT9aRq1vNlXrwBg7JdNYd_KalUXQ7SPV_WCvByFllzy9LmTT_YVBApP-ZSUWlk1l2GhtMlJoSVKNlmIUFUjo-I0ES-hmhA80lzGw");'></div>
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-sm">
+<span class="material-symbols-outlined text-on-primary text-5xl">play_circle</span>
+</div>
+</div>
+<div class="mt-6 flex justify-between items-center">
+<div>
+<span class="font-label-caps text-label-caps text-on-surface-variant">MOTION DESIGN</span>
+<h3 class="font-headline-sm text-headline-sm mt-2 text-primary">Teoria da Mente</h3>
+</div>
+</div>
+</div>
+<!-- Motion: Pixel Morto -->
+<div class="md:col-span-12 group cursor-pointer" onclick="openVideoModal('https://twitter.com/bistmung/status/1960479829775548447', 'twitter')">
+<div class="relative w-full h-[400px] overflow-hidden bg-surface-container border border-outline-variant/10 rounded-xl">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-1000 group-hover:scale-110" data-alt="Pixel Morto motion graphics" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDVQzVNnh9xPIAhughzAoWT8ghsBPgXY35uDybxjxfSlTZp-6tWT_aoyqpaFiEphFk8XqEh3gNF6zI0G50TqHqbx-WdJZVFvUbDPygnj0WEgI2R8mtXu54qXoxs4PdMbNbVkyeNrDd231MsUPgYxRUS8ErkVvp90B1KkWFx8rMlrWZHITvNN6oTeWpWM1zHa0nyOXOA7cCop3u8uj97KIeQ-rXUfCObgEzOuWX-EddKRjMKWkzwtyirrH-EXvkljJhKyA");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent flex flex-col justify-end p-margin-desktop">
+<span class="font-label-caps text-label-caps text-secondary-container mb-2">TIWCOZZ COLLAB</span>
+<h3 class="font-display-lg-mobile text-display-lg-mobile text-on-primary font-bold">Pixel Morto (Mouthwashing)</h3>
+<div class="mt-4 flex items-center gap-2 text-on-primary/60 group-hover:text-on-primary transition-colors">
+<span class="font-label-caps text-label-caps">VIEW FULL MOTION PIECE</span>
+<span class="material-symbols-outlined">trending_flat</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="bg-primary py-stack-xl" id="contact">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-lg">
+<div class="space-y-stack-md">
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-primary leading-none">Vamos <br/>Conversar?</h2>
+<p class="font-body-lg text-body-lg text-on-primary/60 max-w-md">Disponível para novos projetos de edição e motion design. Focado em qualidade cinematográfica e narrativa visual.</p>
+</div>
+<div class="flex flex-col justify-center space-y-12">
+<!-- Contact Links -->
+<div class="grid grid-cols-1 gap-8">
+<a class="group flex items-center justify-between border-b border-on-primary/20 pb-4 hover:border-secondary-container transition-colors" href="mailto:bistmung@gmail.com">
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-secondary-container" style='font-variation-settings: "FILL" 1;'>mail</span>
+<span class="font-headline-sm text-headline-sm text-on-primary">E-mail</span>
+</div>
+<span class="font-body-md text-on-primary/40 group-hover:text-secondary-container transition-colors">Entrar em contato</span>
+</a>
+<a class="group flex items-center justify-between border-b border-on-primary/20 pb-4 hover:border-secondary-container transition-colors" href="https://wa.me/5593991340255" target="_blank">
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-secondary-container" style='font-variation-settings: "FILL" 1;'>chat</span>
+<span class="font-headline-sm text-headline-sm text-on-primary">WhatsApp</span>
+</div>
+<span class="font-body-md text-on-primary/40 group-hover:text-secondary-container transition-colors">+55 93 99134-0255</span>
+</a>
+<a class="group flex items-center justify-between border-b border-on-primary/20 pb-4 hover:border-secondary-container transition-colors" href="https://x.com/bistmung" target="_blank">
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-secondary-container" style='font-variation-settings: "FILL" 1;'>share</span>
+<span class="font-headline-sm text-headline-sm text-on-primary">Twitter / X</span>
+</div>
+<span class="font-body-md text-on-primary/40 group-hover:text-secondary-container transition-colors">@bistmung</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface dark:bg-surface w-full py-stack-lg border-t border-outline-variant/20">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto gap-8">
+<div class="font-label-caps text-label-caps text-primary tracking-widest">BISTMUNG</div>
+<div class="flex gap-8">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="mailto:bistmung@gmail.com">Email</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="https://wa.me/5593991340255">Message</a>
+<a class="font-body-md text-body-md text-primary font-bold transition-colors duration-300" href="#work">Portfolio</a>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 Bistmung. All rights reserved.</p>
+</div>
+</footer>
+<!-- Video Modal System -->
+<div class="fixed inset-0 z-[100] hidden items-center justify-center p-4 md:p-8 bg-on-background/95 backdrop-blur-xl transition-opacity duration-300" id="videoModal">
+<!-- Close Button -->
+<button class="absolute top-6 right-6 text-on-primary hover:text-secondary-container transition-all z-[110] focus:outline-none focus:ring-2 focus:ring-secondary-container/50 rounded-full p-2" onclick="closeVideoModal()">
+<span class="material-symbols-outlined text-4xl">close</span>
+</button>
+<!-- Modal Content -->
+<div class="relative w-full max-w-5xl flex items-center justify-center transition-all duration-500 scale-95 opacity-0" id="modalContainer">
+<!-- Landscape Player -->
+<div class="hidden w-full aspect-video shadow-2xl rounded-2xl overflow-hidden border border-outline-variant/20 bg-black" id="landscapePlayer">
+<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" class="w-full h-full" frameborder="0" id="landscapeIframe"></iframe>
+</div>
+<!-- Portrait Player (9:16) -->
+<div class="hidden h-[85vh] aspect-[9/16] shadow-2xl rounded-2xl overflow-hidden border border-outline-variant/20 bg-black" id="portraitPlayer">
+<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" class="w-full h-full" frameborder="0" id="portraitIframe"></iframe>
+</div>
+<!-- External Link Card (For X/Twitter Restricted Embeds) -->
+<div class="hidden w-full max-w-lg bg-surface-container border border-outline-variant/20 rounded-2xl p-stack-md text-center space-y-6 shadow-2xl" id="externalCard">
+<div class="flex justify-center">
+<div class="w-20 h-20 bg-secondary-container/20 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-4xl text-secondary">movie_edit</span>
+</div>
+</div>
+<div class="space-y-2">
+<h3 class="font-headline-md text-headline-md text-primary">Abrir Obra</h3>
+<p class="font-body-md text-on-surface-variant">Para visualizar este projeto com a melhor qualidade, abra o link original na plataforma X.</p>
+</div>
+<a class="block w-full bg-primary text-on-primary py-4 font-label-caps text-label-caps tracking-widest hover:opacity-90 transition-opacity rounded-lg" href="#" id="externalLink" target="_blank">ABRIR EXTERNAMENTE</a>
+<button class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" onclick="closeVideoModal()">VOLTAR AO PORTFÓLIO</button>
+</div>
+</div>
+</div>
+<script>
+    const modal = document.getElementById('videoModal');
+    const modalContainer = document.getElementById('modalContainer');
+    const landscapePlayer = document.getElementById('landscapePlayer');
+    const portraitPlayer = document.getElementById('portraitPlayer');
+    const externalCard = document.getElementById('externalCard');
+    const landscapeIframe = document.getElementById('landscapeIframe');
+    const portraitIframe = document.getElementById('portraitIframe');
+    const externalLink = document.getElementById('externalLink');
+
+    function openVideoModal(url, type) {
+        // Reset state
+        landscapePlayer.classList.add('hidden');
+        portraitPlayer.classList.add('hidden');
+        externalCard.classList.add('hidden');
+        landscapeIframe.src = '';
+        portraitIframe.src = '';
+
+        // Show modal base
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        
+        // Prevent body scroll
+        document.body.style.overflow = 'hidden';
+
+        // Configure player
+        if (type === 'portrait') {
+            portraitPlayer.classList.remove('hidden');
+            portraitIframe.src = url;
+        } else if (type === 'twitter') {
+            // Prioritize external card for Twitter to ensure reliability within frames
+            externalCard.classList.remove('hidden');
+            externalLink.href = url;
+        } else {
+            landscapePlayer.classList.remove('hidden');
+            landscapeIframe.src = url;
+        }
+
+        // Animate in
+        setTimeout(() => {
+            modalContainer.classList.remove('scale-95', 'opacity-0');
+            modalContainer.classList.add('scale-100', 'opacity-100');
+        }, 10);
+    }
+
+    function closeVideoModal() {
+        modalContainer.classList.remove('scale-100', 'opacity-100');
+        modalContainer.classList.add('scale-95', 'opacity-0');
+        
+        setTimeout(() => {
+            modal.classList.remove('flex');
+            modal.classList.add('hidden');
+            landscapeIframe.src = '';
+            portraitIframe.src = '';
+            document.body.style.overflow = '';
+        }, 300);
+    }
+
+    // Close on overlay click
+    modal.addEventListener('click', (e) => {
+        if (e.target === modal) {
+            closeVideoModal();
+        }
+    });
+
+    // ESC key listener
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+            closeVideoModal();
+        }
+    });
+
+    // Intersection Observer for fade-in animations
+    const observerOptions = {
+        threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('opacity-100', 'translate-y-0');
+                entry.target.classList.remove('opacity-0', 'translate-y-10');
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('section > div, section > .space-y-stack-lg').forEach(section => {
+        section.classList.add('transition-all', 'duration-1000', 'ease-out', 'opacity-0', 'translate-y-10');
+        observer.observe(section);
+    });
+</script>
+</body></html>
